@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mis Actividades</title>
+</head>
+<body>
+    <h1>Listado de Actividades del Proyecto</h1>
+    <ul>
+        {% for actividad in actividades %}
+            <li>
+                <strong>{{ actividad.titulo }}</strong>: 
+                {{ actividad.descripcion }}
+                <small>(Creado: {{ actividad.fecha_creacion }})</small>
+            </li>
+        {% empty %}
+            <li>No hay actividades registradas aún.</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
